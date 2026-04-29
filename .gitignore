@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# Large files / Images
+*.jpg
+*.png
+*.jpeg
+*.json
+!README.md
+!requirements.txt
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
